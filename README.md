@@ -4,3 +4,4 @@
 
 - ЛР 1. Перша HTML-сторінка: [код](lab-01), [сайт](https://Schensnevych.github.io/web-labs/lab-01/)
 - ЛР 2. Зображення, відео та мапа: [код](lab-02), [сайт](https://Schensnevych.github.io/web-labs/lab-02/)
+- ЛР 3. Семантична структура й таблиця: [код](lab-03), [сайт](https://Schensnevych.github.io/web-labs/lab-03/)
