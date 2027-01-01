@@ -15,3 +15,4 @@
 - ЛР 11. Перші скрипти: змінні, умови, функції: [код](lab-11), [сайт](https://Schensnevych.github.io/web-labs/lab-11/)
 - ЛР 12–13. Картки з масиву та перевірка форми: [код](lab-12-13), [сайт](https://Schensnevych.github.io/web-labs/lab-12-13/)
 - ЛР 14. Дані з JSON і погода: [код](lab-14), [сайт](https://Schensnevych.github.io/web-labs/lab-14/)
+- ПР 3. Завдання, рецензія, версія 1.0.0: [код](practice-03), [сайт](https://Schensnevych.github.io/web-labs/practice-03/)
