@@ -10,3 +10,4 @@
 - ЛР 5. Перші стилі: [код](lab-05), [сайт](https://Schensnevych.github.io/web-labs/lab-05/)
 - ЛР 6. Відступи, шрифти, фон, рамки: [код](lab-06), [сайт](https://Schensnevych.github.io/web-labs/lab-06/)
 - ЛР 7–8. Сторінка за макетом Figma: [код](lab-07-08), [сайт](https://Schensnevych.github.io/web-labs/lab-07-08/)
+- ЛР 9. Сторінка для телефона й комп’ютера: [код](lab-09), [сайт](https://Schensnevych.github.io/web-labs/lab-09/)
