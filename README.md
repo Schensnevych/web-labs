@@ -11,3 +11,4 @@
 - ЛР 6. Відступи, шрифти, фон, рамки: [код](lab-06), [сайт](https://Schensnevych.github.io/web-labs/lab-06/)
 - ЛР 7–8. Сторінка за макетом Figma: [код](lab-07-08), [сайт](https://Schensnevych.github.io/web-labs/lab-07-08/)
 - ЛР 9. Сторінка для телефона й комп’ютера: [код](lab-09), [сайт](https://Schensnevych.github.io/web-labs/lab-09/)
+- ЛР 10. Наведення, переходи та проста анімація: [код](lab-10), [сайт](https://Schensnevych.github.io/web-labs/lab-10/)
