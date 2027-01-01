@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав’ярня</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p><img src="images/logo.svg" width="64" height="64" alt=""></p>
+        <nav>
+            <ul>
+                <li><a class="current" href="index.html">Головна</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="order.html">Замовлення</a></li>
+                <li><a href="about.html">Про нас</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Кав’ярня</h1>
+        <p>Готуємо каву з щойно змеленого зерна.</p>
+        <p><strong>Перша чашка для нових гостей безкоштовна.</strong></p>
+        <section>
+            <h2>Меню</h2>
+            <ul class="cards">
+                <li><img src="images/espresso.png" alt="Маленька чашка темної кави на білому блюдці" width="800" height="600">
+                    <h3>Еспресо</h3>
+                    <p>чорна кава</p>
+                    <p class="price">45 ₴</p>
+                </li>
+                <li><img src="images/cappuccino.png" alt="Чашка кави з колом білої пінки посередині" width="800" height="600">
+                    <h3>Капучино</h3>
+                    <p>з молоком</p>
+                    <p class="price">55 ₴</p>
+                </li>
+                <li><img src="images/latte.png" alt="Велика чашка кави із серцем із молочної пінки" width="800" height="600">
+                    <h3>Лате</h3>
+                    <p>велика чашка</p>
+                    <p class="price">65 ₴</p>
+                </li>
+            </ul>
+        </section>
+        <div class="two">
+            <section>
+                <h2>Ціни</h2>
+                <table>
+                    <caption>Ціна напою, ₴</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" rowspan="2">Напій</th>
+                            <th scope="colgroup" colspan="2">Розмір</th>
+                        </tr>
+                        <tr>
+                            <th scope="col">Малий</th>
+                            <th scope="col">Великий</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Еспресо</th>
+                            <td>45</td>
+                            <td>60</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Капучино</th>
+                            <td>55</td>
+                            <td>70</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Лате</th>
+                            <td>65</td>
+                            <td>80</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" class="note">Вівсяне молоко: +10 ₴</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <section>
+                <h2>Як замовити</h2>
+                <ol>
+                    <li>Виберіть напій у меню.</li>
+                    <li>Скажіть бариста розмір чашки.</li>
+                    <li>Оплатіть і заберіть каву.</li>
+                </ol>
+            </section>
+        </div>
+        <section>
+            <h2>Відео про нас</h2>
+            <video controls preload="metadata" width="480" height="270" poster="media/poster.png">
+                <source src="media/promo.mp4" type="video/mp4">
+                <p><a href="media/promo.mp4">Завантажити відео</a></p>
+            </video>
+        </section>
+    </main>
+    <footer>
+        <p>Кав’ярня, вул. Кавова, 5, м. Прикладне</p>
+        <p><a href="about.html#hours">Години роботи</a></p>
+    </footer>
+</body>
+</html>
