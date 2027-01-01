@@ -6,3 +6,4 @@
 - ЛР 2. Зображення, відео та мапа: [код](lab-02), [сайт](https://Schensnevych.github.io/web-labs/lab-02/)
 - ЛР 3. Семантична структура й таблиця: [код](lab-03), [сайт](https://Schensnevych.github.io/web-labs/lab-03/)
 - ЛР 4. Форма замовлення: [код](lab-04), [сайт](https://Schensnevych.github.io/web-labs/lab-04/)
+- ПР 2. Гілки та pull request: [код](practice-02), [сайт](https://Schensnevych.github.io/web-labs/practice-02/)
