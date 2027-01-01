@@ -8,3 +8,4 @@
 - ЛР 4. Форма замовлення: [код](lab-04), [сайт](https://Schensnevych.github.io/web-labs/lab-04/)
 - ПР 2. Гілки та pull request: [код](practice-02), [сайт](https://Schensnevych.github.io/web-labs/practice-02/)
 - ЛР 5. Перші стилі: [код](lab-05), [сайт](https://Schensnevych.github.io/web-labs/lab-05/)
+- ЛР 6. Відступи, шрифти, фон, рамки: [код](lab-06), [сайт](https://Schensnevych.github.io/web-labs/lab-06/)
