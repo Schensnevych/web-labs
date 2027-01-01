@@ -12,3 +12,4 @@
 - ЛР 7–8. Сторінка за макетом Figma: [код](lab-07-08), [сайт](https://Schensnevych.github.io/web-labs/lab-07-08/)
 - ЛР 9. Сторінка для телефона й комп’ютера: [код](lab-09), [сайт](https://Schensnevych.github.io/web-labs/lab-09/)
 - ЛР 10. Наведення, переходи та проста анімація: [код](lab-10), [сайт](https://Schensnevych.github.io/web-labs/lab-10/)
+- ЛР 11. Перші скрипти: змінні, умови, функції: [код](lab-11), [сайт](https://Schensnevych.github.io/web-labs/lab-11/)
