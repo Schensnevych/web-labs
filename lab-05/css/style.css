@@ -1,0 +1,60 @@
+:root {
+    --color-bg: #FBF7F2;
+    --color-text: #2B211C;
+    --color-accent: #6B4127;
+    --color-dark: #4A2A1B;
+    --color-light: #EFE6DC;
+    --color-muted: #6F5B4E;
+    --color-error: #B3261E;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: Arial, sans-serif;
+}
+
+h1, h2 {
+    color: var(--color-accent);
+}
+
+header, footer {
+    background: var(--color-light);
+}
+
+a {
+    color: var(--color-accent);
+}
+
+.current {
+    color: var(--color-dark);
+    font-weight: bold;
+}
+
+.note {
+    color: var(--color-muted);
+    font-style: italic;
+}
+
+a:hover {
+    background: var(--color-accent);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--color-light);
+}
+
+button {
+    background: var(--color-accent);
+    color: white;
+    font: inherit;
+}
+
+button:hover {
+    background: var(--color-dark);
+}
+
+input:user-invalid, select:user-invalid {
+    border: 2px solid var(--color-error);
+}

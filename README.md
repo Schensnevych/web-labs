@@ -7,3 +7,4 @@
 - ЛР 3. Семантична структура й таблиця: [код](lab-03), [сайт](https://Schensnevych.github.io/web-labs/lab-03/)
 - ЛР 4. Форма замовлення: [код](lab-04), [сайт](https://Schensnevych.github.io/web-labs/lab-04/)
 - ПР 2. Гілки та pull request: [код](practice-02), [сайт](https://Schensnevych.github.io/web-labs/practice-02/)
+- ЛР 5. Перші стилі: [код](lab-05), [сайт](https://Schensnevych.github.io/web-labs/lab-05/)

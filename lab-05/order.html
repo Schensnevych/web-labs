@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав’ярня: замовлення</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a class="current" href="order.html">Замовлення</a></li>
+                <li><a href="about.html">Про нас</a></li>
+            </ul>
+        </nav>
+        <p><img src="images/logo.svg" width="64" height="64" alt=""></p>
+    </header>
+    <main>
+        <h1>Кав’ярня: замовлення</h1>
+        <p class="note">Заповніть форму. Поля з позначкою «обов’язково» пропускати не можна.</p>
+        <form action="done.html" method="get">
+            <p><label for="name">Ім’я (обов’язково)</label> <input type="text" id="name" name="name" required minlength="2"></p>
+            <p><label for="phone">Телефон, +380 і 9 цифр (обов’язково)</label> <input type="tel" id="phone" name="phone" required pattern="\+380( ?[0-9]){9}"></p>
+            <p><label for="item">Напій (обов’язково)</label> <select name="item" id="item" required>
+                    <option value="">Не вибрано</option>
+                    <option value="espresso">Еспресо</option>
+                    <option value="cappuccino">Капучино</option>
+                    <option value="latte">Лате</option>
+                </select></p>
+            <fieldset>
+                <legend>Розмір</legend><label><input type="radio" name="option" value="small" checked> Малий</label><label><input type="radio" name="option" value="large"> Великий</label>
+            </fieldset>
+            <p><label for="qty">Кількість чашок</label> <input type="number" id="qty" name="qty" value="1" min="1" max="10"></p>
+            <p><label><input type="checkbox" name="extra" value="oat"> Вівсяне молоко, +10 ₴</label></p>
+            <p><label for="comment">Коментар</label> <textarea name="comment" id="comment" rows="3"></textarea></p><button type="submit">Замовити</button>
+        </form>
+    </main>
+    <footer>
+        <p>Кав’ярня, вул. Кавова, 5, м. Прикладне</p>
+        <p><a href="about.html#hours">Години роботи</a></p>
+    </footer>
+</body>
+</html>
